@@ -1,0 +1,13 @@
+faster-whisper
+ffmpeg-python
+numpy
+pandas
+nltk
+spacy
+networkx
+scikit-learn
+dateparser
+python-dotenv
+openai>=1.40.0
+streamlit
+pydub
